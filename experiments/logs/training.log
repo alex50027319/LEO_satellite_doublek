@@ -1,0 +1,19 @@
+2025-10-25 16:59:58,598 - INFO - Starting training...
+2025-10-25 16:59:58,598 - INFO - Agent type: PPO
+2025-10-25 16:59:58,598 - INFO - Max episodes: 10
+2025-10-25 17:00:24,208 - INFO - Starting training...
+2025-10-25 17:00:24,208 - INFO - Agent type: PPO
+2025-10-25 17:00:24,208 - INFO - Max episodes: 10
+2025-10-25 17:00:47,307 - INFO - Starting training...
+2025-10-25 17:00:47,307 - INFO - Agent type: PPO
+2025-10-25 17:00:47,313 - INFO - Max episodes: 5
+2025-10-25 17:01:10,868 - INFO - Starting training...
+2025-10-25 17:01:10,868 - INFO - Agent type: PPO
+2025-10-25 17:01:10,871 - INFO - Max episodes: 3
+2025-10-25 17:01:30,607 - INFO - Starting training...
+2025-10-25 17:01:30,612 - INFO - Agent type: DQN
+2025-10-25 17:01:30,612 - INFO - Max episodes: 3
+2025-10-25 17:01:31,647 - INFO - Episode    0 | Reward:   587.95 | Avg Reward:   587.95 | Length: 1440 | Quality: 0.067 | Time: 1.04s
+2025-10-25 17:01:33,937 - INFO - Training completed in 3.33 seconds
+2025-10-25 17:01:33,968 - INFO - Model saved: experiments\models\DQN_episode_final.pth
+2025-10-25 17:03:02,306 - INFO - Training curves saved: experiments\results\training_curves.png
